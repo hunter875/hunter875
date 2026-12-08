@@ -1,21 +1,31 @@
-# Hi, I'm hunter875
+# hunter875
 
-### Software developer · Backend systems · Workflow automation
+I build backend APIs, document pipelines, and tools for bilingual workflows.
 
-I build practical software for backend workflows, document processing, and full-stack products. My projects focus on clear service boundaries, reviewable outputs, and automation that remains understandable to the people using it.
+[Portfolio](https://hunter875.github.io/) · [Freelance inquiries](https://hunter875.github.io/#contact)
 
-## Selected work
+## Selected projects
 
-- **[meetEX](https://github.com/hunter875/meetEX)** — A local Google Meet copilot with project retrieval, English–Vietnamese suggestions, evidence-backed reports, and response routing.
-- **[EduMatch](https://github.com/hunter875/edumatch-production)** — A scholarship discovery platform built as a set of services, with matching, applications, messaging, and notifications.
-- **[Document Automation Engine](https://github.com/hunter875/doc-automation-engine)** — A document pipeline for structured PDF extraction, human review, report aggregation, and Word export, with optional LLM enrichment.
+### [meetEX](https://github.com/hunter875/meetEX)
 
-## Tools I use
+A local Google Meet copilot for Vietnamese developers working in English. It reads live captions and uses project documents to suggest English replies and draft meeting reports with source references.
 
-`Python` · `FastAPI` · `Java` · `Spring Boot` · `TypeScript` · `Next.js` · `PostgreSQL` · `Docker` · `RabbitMQ`
+**Stack** · FastAPI, React, TypeScript, SQLite FTS5
 
-## Freelance
+[Project documentation](https://github.com/hunter875/meetEX/blob/main/docs/README.md)
 
-Open to freelance projects involving backend APIs, workflow automation, and document processing.
+### [Document Automation Engine](https://github.com/hunter875/doc-automation-engine)
 
-[Portfolio](https://hunter875.github.io) · [GitHub](https://github.com/hunter875)
+Turns daily PDF reports into weekly Word reports. Reviewers can correct extracted data before the system combines the reports and fills a Word template.
+
+**Stack** · FastAPI, Celery, PostgreSQL, Next.js
+
+[Pipeline overview](https://github.com/hunter875/doc-automation-engine/blob/main/docs/SYSTEM_OVERVIEW.md)
+
+### [EduMatch](https://github.com/hunter875/edumatch-production)
+
+A scholarship platform where students can find opportunities, apply, and track their applications. A dedicated matching service uses RabbitMQ to process recommendation jobs asynchronously.
+
+**Stack** · Spring Boot, FastAPI, Next.js, RabbitMQ
+
+[System architecture](https://github.com/hunter875/edumatch-production/blob/main/docs/01-system-architecture.md)
