@@ -1,31 +1,30 @@
-# hunter875
+[![HUNTER.OPS — Backend systems and workflow automation](assets/hunter-ops.png)](https://hunter875.github.io/)
 
-I build backend APIs, document pipelines, and tools for bilingual workflows.
+I build tools that turn meeting captions and PDFs into outputs people can review and use.
 
 [Portfolio](https://hunter875.github.io/) · [Freelance inquiries](https://hunter875.github.io/#contact)
 
-## Selected projects
+## Featured project · meetEX
 
-### [meetEX](https://github.com/hunter875/meetEX)
+A local Google Meet copilot for Vietnamese developers working in English. It retrieves project context, suggests replies in plain English, and drafts meeting reports with links to the source material.
 
-A local Google Meet copilot for Vietnamese developers working in English. It reads live captions and uses project documents to suggest English replies and draft meeting reports with source references.
+[Repository](https://github.com/hunter875/meetEX) · [Demo and documentation](https://github.com/hunter875/meetEX/blob/main/docs/README.md)
 
-**Stack** · FastAPI, React, TypeScript, SQLite FTS5
+[![meetEX demo workspace showing an API note retrieved from an indexed project document](assets/meetex-demo.png)](https://github.com/hunter875/meetEX/blob/main/docs/evidence/projects.png)
 
-[Project documentation](https://github.com/hunter875/meetEX/blob/main/docs/README.md)
+## More projects
 
-### [Document Automation Engine](https://github.com/hunter875/doc-automation-engine)
-
-Turns daily PDF reports into weekly Word reports. Reviewers can correct extracted data before the system combines the reports and fills a Word template.
-
-**Stack** · FastAPI, Celery, PostgreSQL, Next.js
-
-[Pipeline overview](https://github.com/hunter875/doc-automation-engine/blob/main/docs/SYSTEM_OVERVIEW.md)
-
-### [EduMatch](https://github.com/hunter875/edumatch-production)
-
-A scholarship platform where students can find opportunities, apply, and track their applications. A dedicated matching service uses RabbitMQ to process recommendation jobs asynchronously.
-
-**Stack** · Spring Boot, FastAPI, Next.js, RabbitMQ
-
-[System architecture](https://github.com/hunter875/edumatch-production/blob/main/docs/01-system-architecture.md)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/hunter875/doc-automation-engine">Document Automation Engine</a></strong>
+      <p>Turns daily PDF reports into weekly Word reports with a human review step.</p>
+      <a href="https://github.com/hunter875/doc-automation-engine/blob/main/docs/SYSTEM_OVERVIEW.md">Pipeline overview →</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/hunter875/edumatch-production">EduMatch</a></strong>
+      <p>Helps students discover scholarships, get recommendations, and track applications.</p>
+      <a href="https://github.com/hunter875/edumatch-production/blob/main/docs/01-system-architecture.md">System architecture →</a>
+    </td>
+  </tr>
+</table>
