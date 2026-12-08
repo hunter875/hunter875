@@ -1,30 +1,17 @@
 [![HUNTER.OPS — Backend systems and workflow automation](assets/hunter-ops.png)](https://hunter875.github.io/)
 
-I build tools that turn meeting captions and PDFs into outputs people can review and use.
+I build backend systems for document processing, reporting, and workflow automation.
 
 [Portfolio](https://hunter875.github.io/) · [Freelance inquiries](https://hunter875.github.io/#contact)
 
-## Featured project · meetEX
+## Featured project · Document Automation Engine
 
-A local Google Meet copilot for Vietnamese developers working in English. It retrieves project context, suggests replies in plain English, and drafts meeting reports with links to the source material.
+Turns daily fire safety and rescue PDFs into weekly Word reports. It extracts text and tables with deterministic rules, lets reviewers correct the data, and combines approved records into a document that follows a Word template.
 
-[Repository](https://github.com/hunter875/meetEX) · [Demo and documentation](https://github.com/hunter875/meetEX/blob/main/docs/README.md)
+`FastAPI` · `Celery` · `PostgreSQL` · `Next.js`
 
-[![meetEX demo workspace showing an API note retrieved from an indexed project document](assets/meetex-demo.png)](https://github.com/hunter875/meetEX/blob/main/docs/evidence/projects.png)
+[Repository and quickstart](https://github.com/hunter875/doc-automation-engine) · [System overview](https://github.com/hunter875/doc-automation-engine/blob/main/docs/SYSTEM_OVERVIEW.md)
 
-## More projects
+## More work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/hunter875/doc-automation-engine">Document Automation Engine</a></strong>
-      <p>Turns daily PDF reports into weekly Word reports with a human review step.</p>
-      <a href="https://github.com/hunter875/doc-automation-engine/blob/main/docs/SYSTEM_OVERVIEW.md">Pipeline overview →</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/hunter875/edumatch-production">EduMatch</a></strong>
-      <p>Helps students discover scholarships, get recommendations, and track applications.</p>
-      <a href="https://github.com/hunter875/edumatch-production/blob/main/docs/01-system-architecture.md">System architecture →</a>
-    </td>
-  </tr>
-</table>
+**[EduMatch](https://github.com/hunter875/edumatch-production)** helps students discover scholarships, get recommendations, and track applications. [System architecture](https://github.com/hunter875/edumatch-production/blob/main/docs/01-system-architecture.md)
